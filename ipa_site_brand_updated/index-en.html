@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iraqi Pharmacy Academy</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="top-strip">
+      <a href="#">Colleges ▼</a>
+      <a href="#">Divisions &amp; Departments ▼</a>
+      <div class="search-box">
+        <input type="text" placeholder="Search...">
+        <button>🔍</button>
+      </div>
+    </div>
+    <div class="top-bar">
+      <div class="logo">
+        <img src="assets/ipa-logo.png" alt="Iraqi Pharmacy Academy logo">
+        <span class="brand">Iraqi Pharmacy Academy (IPA)</span>
+      </div>
+      <nav class="primary">
+        <div class="drop">
+          <a href="#">ADMISSIONS ▾</a>
+          <div class="menu">
+            <a href="#">Undergraduate</a>
+            <a href="#">Graduate</a>
+            <a href="#">International</a>
+          </div>
+        </div>
+        <div class="drop">
+          <a href="#">RESEARCH ▾</a>
+          <div class="menu">
+            <a href="#">Departments</a>
+            <a href="#">Publications</a>
+            <a href="#">Funding</a>
+          </div>
+        </div>
+        <div class="drop">
+          <a href="#">NEWS &amp; EVENTS ▾</a>
+          <div class="menu">
+            <a href="#">Latest News</a>
+            <a href="#">Conferences</a>
+            <a href="#">Calendar</a>
+          </div>
+        </div>
+        <div class="drop">
+          <a href="#">ABOUT ▾</a>
+          <div class="menu">
+            <a href="#">History</a>
+            <a href="#">Leadership</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="sub-links">
+      <a href="#">Staff</a>
+      <a href="#">Oxford students</a>
+      <a href="#">Alumni</a>
+      <a href="#">Local community</a>
+      <span style="margin-left:auto"><a href="index-ar.html">AR</a> | EN</span>
+    </div>
+  </header>
+
+  <div class="slider">
+    <div class="slides">
+      <img src="https://picsum.photos/id/1015/1600/900" alt="Slide 1">
+      <img src="https://picsum.photos/id/1016/1600/900" alt="Slide 2">
+      <img src="https://picsum.photos/id/1018/1600/900" alt="Slide 3">
+    </div>
+    <div id="captionBox" class="caption">🌍 Climate Modelling, Weather and Extreme Events</div>
+    <button class="info-btn" onclick="toggleInfo()">i</button>
+    <div id="infoBox" class="info-box">
+      <span class="close" onclick="toggleInfo()">✖</span>
+      <div id="infoText">Details about this slide...</div>
+    </div>
+    <button class="sbtn prev" onclick="moveSlide(-1)">❮</button>
+    <button class="sbtn next" onclick="moveSlide(1)">❯</button>
+    <div class="dots">
+      <button class="active" onclick="goToSlide(0)"></button>
+      <button onclick="goToSlide(1)"></button>
+      <button onclick="goToSlide(2)"></button>
+    </div>
+  </div>
+
+  <section class="section news-events">
+    <div class="news">
+      <h2 class="h2">NEWS <span><a href="#">| All News</a></span></h2>
+      <div class="news-list">
+        <div class="news-item">
+          <img src="https://picsum.photos/seed/n1/600/400" alt="News 1">
+          <h3>Stephen A. Schwarzman Centre for the Humanities opens in Oxford</h3>
+        </div>
+        <div class="news-item">
+          <img src="https://picsum.photos/seed/n2/600/400" alt="News 2">
+          <h3 style="color:var(--accent)">Posthumous degree awarded to pioneering Māori scholar almost 100 years after she began her studies</h3>
+        </div>
+        <div class="news-item">
+          <img src="https://picsum.photos/seed/n3/600/400" alt="News 3">
+          <h3>Expert Comment: If multiculturalism has failed, then what about integration?</h3>
+        </div>
+      </div>
+    </div>
+    <div class="events">
+      <h2 class="h2">EVENTS <span><a href="#">| All Events</a></span></h2>
+      <div class="event-item">
+        <div class="date-box"><span class="day">30</span><span class="month">SEP</span></div>
+        <div class="event-info">
+          <h3>Geological Net Zero: How we will stop climate change... eventually</h3>
+          <p>Saïd Business School - Online Event<br>30 SEP 2025</p>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="date-box"><span class="day">30</span><span class="month">SEP</span></div>
+        <div class="event-info">
+          <h3>The Oxford Berlin Research Partnership Symposium 2025 - Innovation: Pathways to Societal Impact</h3>
+          <p>Lady Margaret Hall<br>30 SEP 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="discover">
+    <h2>DISCOVER</h2>
+    <div class="discover-wrapper">
+      <div class="discover-container" id="discoverContainer">
+        <div class="discover-item">
+          <img src="https://picsum.photos/seed/d1/600/360" alt="Discover 1">
+          <h3>UNIVERSITY RESPONSE TO RECENT EVENTS</h3>
+          <p>Our statement regarding the situation in the Middle East...</p>
+        </div>
+        <div class="discover-item">
+          <img src="https://picsum.photos/seed/d2/600/360" alt="Discover 2">
+          <h3>THE OED BLOG</h3>
+          <p>Word stories – ‘detective’</p>
+        </div>
+        <div class="discover-item">
+          <img src="https://picsum.photos/seed/d3/600/360" alt="Discover 3">
+          <h3>PHILIP STIER</h3>
+          <p>Professor discusses his career and following the science...</p>
+        </div>
+        <div class="discover-item">
+          <img src="https://picsum.photos/seed/d4/600/360" alt="Discover 4">
+          <h3>OXFORD IN THE CONVERSATION</h3>
+          <p>For medieval people, the Moon was a symbol of mystery...</p>
+        </div>
+        <div class="discover-item">
+          <img src="https://picsum.photos/seed/d5/600/360" alt="Discover 5">
+          <h3>TOM MCCARTER</h3>
+          <p>Oxford welcomes a new curator of horticulture...</p>
+        </div>
+      </div>
+      <button id="discoverNext" class="discover-next" onclick="scrollRight()">❯</button>
+    </div>
+  </section>
+
+  <section class="studying">
+    <h2>STUDYING AT OXFORD</h2>
+    <div class="studying-grid">
+      <div class="study-item">
+        <img src="https://picsum.photos/seed/s1/800/500" alt="Undergraduate">
+        <div class="overlay"><span>Undergraduate admissions</span><span>❯</span></div>
+      </div>
+      <div class="study-item">
+        <img src="https://picsum.photos/seed/s2/800/500" alt="Graduate">
+        <div class="overlay red"><span>Graduate admissions</span><span>❯</span></div>
+      </div>
+      <div class="study-item">
+        <img src="https://picsum.photos/seed/s3/800/500" alt="Lifelong learning">
+        <div class="overlay"><span>Lifelong learning</span><span>❯</span></div>
+      </div>
+      <div class="study-item">
+        <img src="https://picsum.photos/seed/s4/800/500" alt="Current Oxford students">
+        <div class="overlay"><span>Current Oxford students</span><span>❯</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <h3>CONNECT WITH US</h3>
+      <div class="social-icons">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Podcast"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Twitter"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384005.png" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384014.png" alt="LinkedIn"></a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>INFORMATION ABOUT</h4>
+        <ul>
+          <li><a href="#">Oxford University</a></li>
+          <li><a href="#">Strategic plan</a></li>
+          <li><a href="#">Oxford’s research</a></li>
+          <li><a href="#">Course fees and funding</a></li>
+          <li><a href="#">Libraries</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>INFORMATION FOR</h4>
+        <ul>
+          <li><a href="#">Prospective undergraduates</a></li>
+          <li><a href="#">Prospective graduate students</a></li>
+          <li><a href="#">Prospective Lifelong Learning students</a></li>
+          <li><a href="#">Current Oxford students</a></li>
+          <li><a href="#">Oxford staff</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>QUICK LINKS</h4>
+        <ul>
+          <li><a href="#">Any questions?</a></li>
+          <li><a href="#">Jobs and vacancies</a></li>
+          <li><a href="#">Term dates</a></li>
+          <li><a href="#">Map</a></li>
+          <li><a href="#">Nexus365 email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© University of Oxford 2025 | <a href="#">Contact us</a> | <a href="#">Privacy policy</a> | <a href="#">Cookie settings</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
